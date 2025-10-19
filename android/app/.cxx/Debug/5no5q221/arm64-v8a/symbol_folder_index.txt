@@ -1,0 +1,1 @@
+/home/wasiu/buget_tracker_Frontend/budgetApp/android/app/build/intermediates/cxx/Debug/5no5q221/obj/arm64-v8a
